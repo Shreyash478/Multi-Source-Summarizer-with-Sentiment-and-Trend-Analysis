@@ -1,0 +1,16 @@
+google-api-python-client
+youtube-transcript-api
+newspaper3k
+gnews
+transformers
+torch
+textblob
+spacy
+nltk
+wordcloud
+matplotlib
+pandas
+tqdm
+lxml_html_clean
+numpy
+requests
